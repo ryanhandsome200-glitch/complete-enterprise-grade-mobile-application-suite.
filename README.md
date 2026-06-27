@@ -1,40 +1,35 @@
-# Enterprise Mobile + Backend Monorepo
+# Documentation Hub
 
-This repository is a production-oriented starter for a portfolio-quality software suite built with React Native and Spring Boot. It is designed for independently deployable applications that share a strict UX quality bar, reusable design system primitives, and enterprise engineering standards.
+This folder contains the complete enterprise documentation set for the monorepo.
 
-## Product Vision
+## Document Index
 
-- Ship mobile products with world-class UI/UX and a distinct brand identity per domain.
-- Deliver robust backend services with secure APIs, modular architecture, and scale-ready foundations.
-- Maintain complete, audit-friendly documentation for product, architecture, operations, and security.
+- `OVERVIEW.md`
+- `INSTALLATION.md`
+- `CONFIGURATION.md`
+- `ARCHITECTURE.md`
+- `API.md`
+- `DATABASE.md`
+- `FEATURES.md`
+- `USER_GUIDE.md`
+- `ADMIN_GUIDE.md`
+- `DEVELOPER_GUIDE.md`
+- `DEPLOYMENT.md`
+- `SECURITY.md`
+- `TESTING.md`
+- `CHANGELOG.md`
+- `FAQ.md`
+- `TROUBLESHOOTING.md`
+- `ROADMAP.md`
 
-## Repository Structure
+## Canonical Scope Coverage
 
-- `apps/`: React Native applications (domain-specific products).
-- `services/`: Spring Boot services and supporting platform APIs.
-- `packages/design-system/`: shared design tokens, theming, components, icons, and motion standards.
-- `docs/`: complete operational and technical documentation set.
-- `.cursor/rules/`: persistent AI guardrails for quality and consistency.
+Each document includes or references guidance for:
 
-## Baseline UX Requirements
-
-All apps must include:
-
-- splash, onboarding, authentication, dashboard, and resilient state screens.
-- material design 3 foundation with branded customization.
-- search/filter workflows, analytics widgets, cards, and interactive dashboards.
-- responsive behavior (phone/tablet/landscape), dark mode, and accessibility support.
-
-## Getting Started
-
-1. Review `docs/OVERVIEW.md` and `docs/ARCHITECTURE.md`.
-2. Apply shared tokens and components from `packages/design-system/`.
-3. Implement app-specific branding while preserving system-level quality constraints.
-4. Keep docs current as features are implemented or modified.
-
-## Quality Principles
-
-- No tutorial-style shortcuts in production paths.
-- No unresolved placeholder behaviors in core business flows.
-- Strong separation of concerns across UI, domain, and infrastructure layers.
-- Security, performance, and observability treated as first-class concerns.
+- project overview, purpose, business goals, target users, and user roles.
+- complete feature list, user journey, app flow, navigation, and screen behavior.
+- frontend/backend stack, folder structure, architecture, database, and API contracts.
+- authentication, authorization, security controls, caching, and error handling.
+- offline behavior, notifications, real-time capabilities, file storage, and background jobs.
+- performance strategy, testing plan, deployment process, CI/CD, scaling, and maintenance.
+- known limitations, FAQ, troubleshooting, and future improvement roadmap.
