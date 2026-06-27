@@ -1,0 +1,12 @@
+{
+  "name": "enterprise-suite-monorepo",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Portfolio-quality monorepo for React Native and Spring Boot applications.",
+  "scripts": {
+    "docs:check": "node ./scripts/docs-check.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
